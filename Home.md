@@ -1,6 +1,6 @@
-Welcome to the my_basecamp wiki!
+Welcome to the Acidcamp wiki!
 
-# BaseCamp Design Documents
+# Acidcamp Design Documents
 
 * [MVP list](https://github.com/TedTran2019-Qwasar/my_basecamp_1/wiki/1.-MVP-list)
 * [Schema](https://github.com/TedTran2019-Qwasar/my_basecamp_1/wiki/2.-Schema)
